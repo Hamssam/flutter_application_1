@@ -1,0 +1,66 @@
+# Misc
+.DS_Store
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.buildlog
+
+# Build outputs
+/build/
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/ephemeral/
+/ios/Flutter/Flutter.podspec
+/ios/Flutter/Flutter.xcframework
+/ios/Flutter/Flutter.framework
+/ios/ServiceDefinitions.json
+/.flutter-plugins
+/.flutter-plugins-dependencies
+/.flutter-plugins
+
+# Android
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+**/android/*.keystore
+**/android/*.jks
+**/android/local.properties
+**/android/.gradle
+**/android/.idea
+
+# Xcode
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Pods
+**/Pods
+**/Podfile.lock
+**/flutter_export_environment.sh
+**/Generated.xcconfig
+**/Flutter/Flutter.framework
+**/Flutter/Flutter.podspec
+**/GeneratedPluginRegistrant.*
+
+# IntelliJ
+*.log
+
+# VS Code
+.vscode/
+
+# Files
+*.class
+*.lock
+*.log
+*.pyc
+*.swp
+*~
+
